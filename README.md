@@ -1,88 +1,76 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:22d3ee&height=200&text=Francis+Ajayi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Oriented%20Developer%20|%20Frontend%20+%20JavaScript%20Focus&descAlignY=60&descSize=16"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:22d3ee&height=200&text=Francis+Ajayi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Web%20Developer%20%7C%20React%20%2B%20JavaScript%20%7C%20Ibadan%2C%20Nigeria&descAlignY=60&descSize=16"/>
 </div>
 
-<p align="center"> 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Google+Sans&weight=600&size=30&duration=4000&pause=1000&color=63A4FF&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+Francis+Ajayi;Welcome+to+My+Profile!" alt="Typing SVG" /> 
-  </a>
-</p>
+## 👋 About
+
+I'm a self-taught web developer in Ibadan, Nigeria. I build fast, responsive sites and web apps with React, JavaScript and Supabase, and I run **Commitfrncs Digital Services**, where I build sites for real estate, e-commerce and portfolio clients.
+
+I learn by shipping. Most of what I know came from building real projects, breaking them and fixing them.
+
+Currently working on: **HTTI Studio v2** and **Tavo**.
+Currently learning: deeper JavaScript, then TypeScript and Next.js.
 
 ---
 
-<div align="center">
-  <a target="_blank" align="center">
-    <img align="center" top="100" height="200" width="400" alt="Typing GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
-  </a>
-</div>
+## 🚀 Projects
 
-## 🧠 About Me
+**HTTI Studio v2** - A design-to-image SaaS tool. Template mode with live editing, code mode, magic link and OAuth sign-in, real-time in-app notifications, PWA support and Paystack payments.
+`React` `Vite` `Tailwind CSS` `Supabase` `Netlify`
 
-I’m a **full-stack–oriented developer** currently focused on strengthening my **JavaScript** and front-end execution.
+**Tavo** - An offline-first digital credit and debt book for shops. Installs from the browser, works in airplane mode, with CSV import/export and password-protected backups.
+`Svelte` `JavaScript` · [tavo.commitfrncs.xyz](https://tavo.commitfrncs.xyz)
 
-I work comfortably with **HTML and CSS** to build responsive, structured interfaces, and I’m actively improving how I design logic, manage state, and write maintainable JavaScript as preparation for deeper backend work.
-
-Most of my learning happens through **building real projects**, breaking them, and refining the implementation.
+**commitfrncs.xyz** - My portfolio and resources site, with a live GitHub feed and case studies.
+`React` `React Router` `Supabase` · [commitfrncs.xyz](https://commitfrncs.xyz)
 
 ---
 
-## 🛠️ Languages & Tools
+## 🛠️ Stack
 
 <div align="center">
 
 ![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=f7df1e)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![Svelte](https://img.shields.io/badge/Svelte-ff3e00?style=for-the-badge&logo=svelte&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06b6d4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646cff?style=for-the-badge&logo=vite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?style=for-the-badge&logo=supabase&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00c7b7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 GitHub Overview
+## 📊 GitHub Stats
 
 <div align="center">
-
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CommitFrncs&theme=tokyonight" width="100%"/>
-
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CommitFrncs&theme=tokyonight" width="45%"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=CommitFrncs&theme=tokyonight" width="45%"/>
-</p>
-
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CommitFrncs&theme=tokyonight" width="48%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CommitFrncs&theme=tokyonight" width="48%"/>
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Work With Me
+
+I take on freelance projects: business sites, e-commerce stores and web apps. If you have something to build, reach out.
 
 <div align="center">
 
+<a href="https://commitfrncs.xyz">
+  <img src="https://img.shields.io/badge/Website-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="mailto:francis@commitfrncs.xyz">
+  <img src="https://img.shields.io/badge/Email-22d3ee?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 <a href="https://github.com/CommitFrncs">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="mailto:fajayi175@gmail.com">
-  <img src="https://img.shields.io/badge/Email-6366f1?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<!-- Add WhatsApp / X / LinkedIn later -->
-
 </div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CommitFrncs&bg_color=0d1117&color=22d3ee&line=6366f1&point=22d3ee&area=true&hide_border=true"/>
-
-</div>
-
----
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:22d3ee&height=120&section=footer"/>
